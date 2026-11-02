@@ -1,0 +1,24 @@
+
+what is visualization ?
+
+Data Visualization is the process of representing data in a visual format, such as charts, graphs and diagrams, to understand information easily.
+
+Technique used in visualization:
+
+Bar Chart → Comparison
+Line Chart → Trend
+Histogram → Distribution
+Pie Chart → Composition
+Scatter Plot → Relationship
+Box Plot → Spread
+Stacked Bar → Contribution
+Map → Location
+Area Chart → Magnitude
+Heatmap → Intensity
+
+
+library : 
+
+Matplotlib =>	Creating basic charts and graphs
+Seaborn =>	Creating attractive statistical visualizations
+Plotly =>	Creating interactive charts and graphs
