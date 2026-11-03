@@ -1,0 +1,55 @@
+Descriptive Statistics : 
+
+Descriptive Statistics is a method of summarizing and describing collected data using numbers, tables, charts and graphs.(It is used to describe the data)
+
+What does Descriptive Statistics include?
+1. Measures of Central Tendency
+- Mean - total number of values / by number of count
+- Median - middle of the value
+- Mode - The number which occur more times it is known as mode
+
+2. Measures of Dispersion
+- Range -> difference between highest and lowest value
+- Variance 
+- Standard Deviation 
+
+3. Measures of Position
+- Quartiles
+- Percentiles
+
+4. Data Visualization
+- Bar charts
+- Pie charts
+- Histograms
+- Box plots
+
+
+Inferential Statistics:
+
+Inferential Statistics is the process of using data from a sample to make conclusions, estimates or predictions about a larger population.
+
+In simple words:
+
+Instead of collecting information from everyone, we collect information from a smaller group (sample) and use it to understand the entire group (population).
+
+2. Real-world example
+Imagine a college has 2,000 students.
+
+The management wants to know:
+
+"Are students satisfied with the college canteen?"
+
+Asking all 2,000 students takes time.
+
+Your collected data:
+- Total college students = 2,000
+- Selected students = 200
+- Satisfied students = 160
+- Not satisfied = 40
+
+
+
+Two main area of Inferential Statistics are :
+
+1. Estimating parameter - It is based on few peoples suggestion 
+2. hyphothesis parameter - Hypothesis testing is a statistical method used to test an assumption or claim about a population using sample data.

@@ -1,0 +1,21 @@
+What is  Statistics ?
+=> Statistics is the process of collecting, organizing, analyzing and interpreting data to make better decisions.
+
+What are the types of Statistics?
+
+=> Discriptive Statistics
+=> Inferential Statistics
+
+Types of data ? 
+
+=>  Qualitative data
+  => It describes and summarizes the data we already have.
+     Example: A company has 5 employees.
+     Salaries: ₹15,000, ₹20,000, ₹25,000, ₹30,000, ₹40,000. 
+     We calculate the average salary to understand the dataset
+
+=> Quantitative data
+
+ => It uses a sample of data to make predictions or conclusions about a larger population.
+    Example:
+    A college has 2,000 students. Instead of asking everyone, we collect feedback from 200 students to understand the satisfaction level of the entire college.

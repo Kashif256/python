@@ -1,0 +1,91 @@
+Types of data :
+
+1. Qualitative data - nominal and ordinal
+2. Quantitative data - Discrete and continous
+
+# QUALITATIVE DATA
+
+# Qualitative Data describes the qualities, characteristics
+# or categories of something.
+
+# It represents data using words, labels or categories
+# rather than numerical measurements.
+
+# Examples:
+# Gender: Male, Female
+# Colour: Red, Blue, Green
+# Payment Method: UPI, Cash, Card
+# Product Category: Electronics, Clothing, Beauty
+
+
+# TYPES OF QUALITATIVE DATA
+
+# 1. NOMINAL DATA
+# Categories without any specific order or ranking.
+
+# Examples:
+# Gender: Male, Female
+# Blood Group: A, B, AB, O
+# Payment Method: UPI, Cash, Card
+
+
+# 2. ORDINAL DATA
+# Categories that have a meaningful order or ranking.
+
+# Examples:
+# Customer Satisfaction:
+# Poor, Average, Good, Excellent
+
+# Education Level:
+# School, Bachelor's, Master's, PhD
+
+# Product Rating:
+# 1 Star, 2 Stars, 3 Stars, 4 Stars, 5 Stars
+
+
+# DIFFERENCE
+
+# Nominal = No order
+# Ordinal = Has order
+
+
+2....  Quantitative data
+
+# QUANTITATIVE DATA
+
+# Quantitative Data represents information
+# that can be counted or measured using numbers.
+
+# Examples:
+# Age = 21
+# Salary = 25000
+# Height = 170.5
+# Weight = 65.7
+
+
+# TYPES OF QUANTITATIVE DATA
+
+# 1. DISCRETE DATA
+# Data that can be counted.
+# Usually represented by whole numbers.
+
+# Examples:
+# Number of students = 50
+# Number of employees = 100
+# Number of cars = 5
+
+
+# 2. CONTINUOUS DATA
+# Data that can be measured.
+# Can contain decimal values.
+
+# Examples:
+# Height = 170.5 cm
+# Weight = 65.7 kg
+# Temperature = 36.5
+
+
+# DIFFERENCE
+
+# Discrete = Countable
+# Continuous = Measurable
