@@ -1,0 +1,28 @@
+# MEASURE OF DISPERSION
+# Measure of Dispersion tells us how spread out
+# or scattered the data values are.
+
+# TYPES OF MEASURE OF DISPERSION
+
+# 1. RANGE
+# Difference between maximum and minimum values.
+# Formula: Range = Maximum - Minimum
+
+# 2. INTERQUARTILE RANGE (IQR)
+# Measures the spread of the middle 50% of data.
+# Formula: IQR = Q3 - Q1
+
+# 3. VARIANCE
+# Measures the average squared distance
+# of values from the mean.
+
+# 4. STANDARD DEVIATION
+# Measures how far values typically spread
+# from the mean.
+# Formula: SD = Square root of Variance
+
+# IMPORTANCE:
+# 1. Understand data spread.
+# 2. Identify outliers.
+# 3. Compare datasets.
+# 4. Understand data consistency.

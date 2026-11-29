@@ -1,0 +1,61 @@
+# POPULATION AND SAMPLE DATA
+
+# POPULATION:
+# Population is the entire group of people,
+# objects or data that we want to study.
+
+# Example:
+# Total students in a college = 2000
+# Population = 2000 students
+
+
+# SAMPLE:
+# Sample is a smaller group selected
+# from the population for analysis.
+
+# Example:
+# Selected students = 200
+# Sample = 200 students
+
+
+# DIFFERENCE:
+
+# Population = Entire group
+# Sample = Smaller selected group
+
+
+types of samplinggg
+
+# SAMPLING
+# Sampling is the process of selecting a smaller
+# group from a larger population for analysis.
+
+# TYPES OF SAMPLING
+
+# 1. PROBABILITY SAMPLING
+# Every member has a known chance of selection.
+# Selection is based on random methods.
+
+# Types:
+# 1. Simple Random Sampling - Equal chance of selection.
+# 2. Systematic Sampling - Selecting at fixed intervals.
+# 3. Stratified Sampling - Dividing into groups and
+#    randomly selecting from each group.
+# 4. Cluster Sampling - Randomly selecting entire groups.
+
+# 2. NON-PROBABILITY SAMPLING
+# Selection is not based on random methods.
+# Every member does not have a known chance of selection.
+
+# Types:
+# 1. Convenience Sampling - Selecting easily available people.
+# 2. Purposive Sampling - Selecting people for a specific purpose.
+# 3. Quota Sampling - Selecting a fixed number from categories.
+# 4. Snowball Sampling - Participants refer other participants.
+
+# DIFFERENCE:
+# Probability = Random selection
+# Non-Probability = Non-random Selection
+
+
+# learn about population sampling
