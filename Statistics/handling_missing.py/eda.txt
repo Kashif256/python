@@ -1,0 +1,400 @@
+How to prepare EDA report 
+for example Credit card defaulters analysis
+
+
+This report is for churn analysis
+
+1. business undderstanding  & overview 
+2. understanding the data
+   2.1 Write the understanding data
+3. Target variable
+   3.1 Finding
+   3.2 Missing data
+   3.3 Initial institutiion from the data
+
+4. analysis part
+   4.1 categorical analysis,graphs- > findings
+   4.2 Numerical analysis 
+
+5. Final thoughts
+
+
+
+
+I'll use a hypothetical credit card customer dataset for the examples. The findings and numbers below are illustrative, not actual results from your `churn.csv` dataset. You can replace them with your actual Python outputs and graphs.
+
+# **EDA Report – Credit Card Customer Churn Analysis**
+
+# **Exploratory Data Analysis (EDA)**
+
+**Project:** Credit Card Customer Churn Analysis
+
+**Domain:** Banking and Financial Services
+
+**Objective:** To understand customer behaviour and identify the factors that lead to customer churn.
+
+**Tools Used:**
+
+- Python
+- Pandas and NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook / VS Code
+
+[public.tableau.com](https://public.tableau.com/app/profile/chidi.phellyx/viz/Creditcarddashboard_16877056840420/Dashboard1?utm_source=chatgpt.com)
+
+# **1. Business Understanding & Overview**
+
+## **1.1 Business Understanding**
+
+Customer churn refers to customers who stop using a company's products or services.
+
+In the banking industry, customer churn occurs when customers close their credit card accounts or stop using the bank's services.
+
+Customer retention is important for banks because acquiring new customers requires more money and effort than retaining existing customers.
+
+Therefore, this analysis focuses on understanding customer behaviour and identifying the reasons behind customer churn.
+
+## **1.2 Business Objectives**
+
+The main objectives of this analysis are:
+
+1. To understand customer demographics and financial information.
+2. To identify the percentage of customers who have left the bank.
+3. To analyse customer behaviour using categorical and numerical variables.
+4. To identify patterns and relationships between customer attributes and churn.
+5. To provide useful insights that can help improve customer retention.
+
+# **2. Understanding the Data**
+
+The dataset contains information about credit card customers, including their personal details, financial information, transaction activities and account status.
+
+## **2.1 Dataset Overview**
+
+For this example, assume the dataset contains the following columns:
+
+| Column          | Description                    |
+| --------------- | ------------------------------ |
+| CLIENTNUM       | Unique customer ID             |
+| Customer_Age    | Age of customer                |
+| Gender          | Male or Female                 |
+| Education_Level | Education qualification        |
+| Marital_Status  | Marital status                 |
+| Income_Category | Annual income category         |
+| Card_Category   | Type of credit card            |
+| Credit_Limit    | Customer's credit limit        |
+| Total_Trans_Amt | Total transaction amount       |
+| Total_Trans_Ct  | Total transaction count        |
+| Months_on_book  | Number of months with the bank |
+| Attrition_Flag  | Customer churn status          |
+
+**Dataset size (illustrative):**
+
+- Total records: 10,000
+- Total columns: 12
+- Numerical columns: 6
+- Categorical columns: 6
+
+The dataset contains both numerical and categorical variables, which help us understand different aspects of customer behaviour.
+
+# **3. Target Variable Analysis**
+
+The target variable is the variable that we want to analyse or predict.
+
+In this project, the target variable is `Attrition_Flag`.
+
+It identifies whether a customer is still using the bank's services or has left the bank.
+
+## **3.1 Target Variable Findings**
+
+The target variable contains two categories:
+
+- Existing Customer – Customers who are still using the bank's services.
+- Attrited Customer – Customers who have left the bank.
+
+[Who is gonna Churn?. Customer churn is one of the most… | by Mustafa Subasi | Medium](https://images.openai.com/static-rsc-4/L31ZiisIin7FZm49m7_r_1InHKDwD2EEt0GuVkqcuy3rHVfn88cmvJhQeaivixrcWXwxk9N3LPn87bj4oMs1D_8sCF7zIqd5JnRN8IjHf8Bb6uuN3hUll9pHvsA-fKGQOrFYkMaJNbTKwYnLcY8XkeGwEoCoSMSSlV-FnrwDTGc?purpose=inline)
+
+[msub83.medium.com](https://msub83.medium.com/who-is-gonna-churn-9181bc79d508?utm_source=chatgpt.com)
+
+**Example findings (hypothetical):**
+
+| Customer status   | Number of customers |
+| ----------------- | ------------------- |
+| Existing Customer | 8,500               |
+| Attrited Customer | 1,500               |
+| Total             | 10,000              |
+
+- 85% of customers are still using the bank's services.
+- 15% of customers have left the bank.
+- The dataset contains more existing customers than attrited customers.
+
+**Interpretation:**
+
+The bank has a 15% customer churn rate. This indicates that a portion of customers are leaving the bank, and the bank needs to understand the reasons behind this behaviour.
+
+## **3.2 Missing Data Analysis**
+
+Missing data refers to values that are not available in the dataset.
+
+We check missing values to understand whether any columns contain incomplete information.
+
+Example:
+
+| Column          | Missing values |
+| --------------- | -------------- |
+| Customer_Age    | 0              |
+| Gender          | 0              |
+| Income_Category | 100            |
+| Education_Level | 50             |
+| Credit_Limit    | 0              |
+
+**Findings:**
+
+- Income_Category contains 100 missing values.
+- Education_Level contains 50 missing values.
+- Other columns do not contain missing values.
+
+**Interpretation:**
+
+Missing values should be handled before performing further analysis to avoid incorrect conclusions.
+
+## **3.3 Initial Insights from the Data**
+
+After checking the dataset structure, target variable and missing values, we can identify some initial observations.
+
+1. Most customers are existing customers.
+2. A smaller percentage of customers have left the bank.
+3. Some categorical columns contain missing values.
+4. The dataset contains both financial and customer demographic information.
+5. Numerical variables such as Credit_Limit and Total_Trans_Amt can help us understand customer financial behaviour.
+
+# **4. Exploratory Data Analysis**
+
+EDA is the process of analysing data using statistical methods and visualizations to identify patterns, relationships and unusual values.
+
+We divide the analysis into two major categories.
+
+## **4.1 Categorical Analysis**
+
+Categorical analysis is used to understand data that contains groups or labels.
+
+Examples:
+
+- Gender
+- Education_Level
+- Marital_Status
+- Income_Category
+- Card_Category
+- Attrition_Flag
+
+### **A. Gender vs Customer Churn**
+
+[Exploring Customer Behavior: A Data Analysis of Credit Card Dataset](https://images.openai.com/static-rsc-4/kNWTrBu1_r8pakbaVOQ7eVcxk_mNKKLwa_cnLL5NFjNu8dd9Xtd4TjS46zVHz12M1uyCreNRSO0ebXRFXAWi6ghEH9MUp7hJe3Fx1r_YyGMsQ5hJ3aNgBZD2qPYPOkHzB_BW4SdoviHLxc3Ivg_LfkrrmiBbVC-48RLh2RzgYuE?purpose=inline)
+
+[linkedin.com](https://www.linkedin.com/pulse/exploring-customer-behavior-data-analysis-credit-card-gordon-kwok?utm_source=chatgpt.com)
+
+**Findings (illustrative):**
+
+- Both male and female customers are present in the dataset.
+- We compare the number of existing and attrited customers in each gender category.
+- The comparison helps identify whether churn patterns differ between male and female customers.
+
+**Business Insight:**
+
+The bank can investigate whether its products and services meet the needs of different customer groups.
+
+### **B. Education Level Analysis**
+
+[Predicting Customer Churn](https://images.openai.com/static-rsc-4/oWc2FUYrMzvHPsML69_g9ryKsIMahVDQi0QzQrEQQiC9xNiDfedVSzNQ2ctthx2dhJTdUH47uT9MzKo50hJhMBTv00h6Q4H9nRbnmAg6oopixZZUkD_YvLQTcvnoQYZtvvNL9rORjgWFg-cULIyaSC3ry3Z-8VYPT5Ii0TyYzuo?purpose=inline)
+
+[gigasheet.com](https://www.gigasheet.com/post/customer-churn-prediction?utm_source=chatgpt.com)
+
+**Findings:**
+
+- Customers belong to different education categories.
+- Graduate and postgraduate customers may form a significant portion of the dataset.
+- Comparing churn across education categories helps identify differences in customer retention.
+
+**Business Insight:**
+
+The bank can understand whether customer education categories show different usage or retention patterns.
+
+### **C. Marital Status Analysis**
+
+[Exploring Customer Behavior: A Data Analysis of Credit Card Dataset | by Gordon Kwok | Medium](https://images.openai.com/static-rsc-4/74RZCDwhZqek06MkVc8yW8TLF5ErCYw6g-87gkmtUoB_I4GcAnRYVt_IcuK4Gv9A_eF5ocaIKi7xeLZAGdQ0xGSiiIm9pHIrleTk2VYdQ6PwE_-D7maevmSJswVxxDTBAgiPcy2MBp5dVFt7cNMUkmBF9iECRBAfitHIsO5ZK34?purpose=inline)
+
+[gordonkwokch.medium.com](https://gordonkwokch.medium.com/exploring-customer-behavior-a-data-analysis-of-credit-card-dataset-aa3d407a079d?utm_source=chatgpt.com)
+
+**Findings:**
+
+- Customers belong to different marital status categories.
+- We compare existing and attrited customers across these categories.
+- This helps identify whether churn behaviour varies according to marital status.
+
+**Business Insight:**
+
+The bank can use customer segmentation to understand different customer groups.
+
+### **D. Card Category Analysis**
+
+[Credit Cards | Visa](https://images.openai.com/static-rsc-4/RzB1t-1FzuE6z7Jic5Wqo1rPNvSu6LAMbKAZCY8Dl2VC5QA3NmdAalgq8KuNl0_3beFH274x_bYfEwy635rDSULEdg99o6OrP9uw6-jRPlGRRa02MzBUfu9Byap7NUzRaghwXHeooNzpDPUxItvTaiWhuQ5ETk4nLeud2f9apVM?purpose=inline)
+
+[visa.com.ph](https://www.visa.com.ph/pay-with-visa/find-a-card/credit-cards.html?utm_source=chatgpt.com)
+
+**Findings:**
+
+- Customers use different card categories.
+- We compare the number of customers in each category.
+- We also analyse the churn rate for each card category.
+
+**Business Insight:**
+
+The bank can evaluate whether particular card categories have higher customer retention and whether card benefits need improvement.
+
+### **Summary of Categorical Analysis**
+
+| Variable        | What we analyse         |
+| --------------- | ----------------------- |
+| Gender          | Churn by gender         |
+| Education_Level | Churn by education      |
+| Marital_Status  | Churn by marital status |
+| Income_Category | Churn by income         |
+| Card_Category   | Churn by card type      |
+
+**Important:** Do not conclude that a category has higher churn just because its customer count is higher. Compare the churn percentage within each category.
+
+## **4.2 Numerical Analysis**
+
+Numerical analysis is used to understand columns containing numerical values.
+
+Examples:
+
+- Customer_Age
+- Credit_Limit
+- Total_Trans_Amt
+- Total_Trans_Ct
+- Months_on_book
+- Total_Revolving_Bal
+
+We use statistical methods and graphs to understand the distribution, average, variation and relationships between numerical variables.
+
+### **A. Customer Age Analysis**
+
+[Exploring Customer Behavior: A Data Analysis of Credit Card Dataset | by Gordon Kwok | Medium](https://images.openai.com/static-rsc-4/pcYD_NeqjKJkI3fInwmOzxFms3Rp6O7PGdtJ2e69WfXy-lHkzPjxZo2tRZLG9ouB1-M7NGlqxUPNWtCgmrgEAncoquZdmOzKYhG29UcYUloFz7RE1mYbt9ws11RF0eNDdeKFGGXg3s1JD5J-ptz8PQ6H6BnwXQRPO4a_fXWB4KI?purpose=inline)
+
+[gordonkwokch.medium.com](https://gordonkwokch.medium.com/exploring-customer-behavior-a-data-analysis-of-credit-card-dataset-aa3d407a079d?utm_source=chatgpt.com)
+
+**Findings:**
+
+- The histogram shows the distribution of customer ages.
+- We can identify the most common age groups.
+- We can check whether the age distribution is normal or skewed.
+
+**Business Insight:**
+
+The bank can identify the age groups that make up its customer base and analyse their churn behaviour.
+
+### **B. Credit Limit Analysis**
+
+[6  Multiple Regression – Introduction to Statistics and Data Science](https://images.openai.com/static-rsc-4/eggq2DNKCC2S-yo9RvSdQ-ye9X5vadyUFeLkgPBcrNgcjYombZVRQJu_uN_LfvlvYKuJr6ldh39XHvxlAX7uafywW6bhX3SY7BPfSfj4HvX3931bhPVtmjrgJh0TO5lmwKmJ0SB8YHBgUyLg0ks8zZy-K2AwNGVRrzzgcJxLfvA?purpose=inline)
+
+[nustat.github.io](https://nustat.github.io/intro-stat-data-sci/06-multiple-regression.html?utm_source=chatgpt.com)
+
+**Findings:**
+
+- Credit_Limit represents the maximum credit amount provided to a customer.
+- We analyse the average and median credit limit.
+- A boxplot helps identify potential outliers.
+
+**Business Insight:**
+
+The bank can compare credit limits between existing and attrited customers to understand whether credit limits are associated with churn.
+
+### **C. Transaction Amount Analysis**
+
+[Bank Transaction Dataset for Fraud Detection | Kaggle](https://images.openai.com/static-rsc-4/L6phvt-c_oIUjBfExmx9z_4YoonOYqubSDDATiI2O_yL_X7MiQJXAxUi6FX3PTFvFJsy67d9OOmIdESmZbU-ue5I2onbrcREbCZg_eM6970182oFTHpj-RdL-NwiorFCzew09x1daJ165eP_AuCh6u2w-55xXtVFgM72ZE9jrck?purpose=inline)
+
+[kaggle.com](https://www.kaggle.com/datasets/valakhorasani/bank-transaction-dataset-for-fraud-detection?utm_source=chatgpt.com)
+
+**Findings:**
+
+- Total_Trans_Amt represents the total transaction amount.
+- We analyse the distribution of transaction amounts.
+- We check whether a small number of customers have unusually high transaction amounts.
+
+**Business Insight:**
+
+The bank can understand customer spending patterns and compare transaction behaviour between existing and attrited customers.
+
+### **D. Transaction Count Analysis**
+
+[public.tableau.com](https://public.tableau.com/app/profile/hirasingh.thakur?utm_source=chatgpt.com)
+
+**Findings:**
+
+- Total_Trans_Ct represents the total number of transactions made by customers.
+- Customers with different transaction frequencies can be compared.
+- We can investigate whether customers with fewer transactions show higher churn rates.
+
+**Business Insight:**
+
+Transaction frequency can help the bank identify less active customers who may need additional engagement.
+
+### **E. Correlation Analysis**
+
+Correlation measures the relationship between two numerical variables.
+
+A correlation heatmap helps identify how strongly numerical variables are related.
+
+[Classification Problem: Customer Churn in a Bank | by gokcesimge | İstanbul Data Science Academy | Medium](https://images.openai.com/static-rsc-4/SFNYFKwNF91LzqYo95Sn0ZrtgvEpi7BuM19LgnyUSUtEdwbf-qNAFlalvk1rSvyqVPXF8ukxznNlwxPunrU8gIxQmsKU8_TUK_lIPG6dq-3lbKd6Ku88cMw84vyVBgSkwVf5RWUAQY0q1a_N3t3ibY3AGndJ0cJLl6fOf_C38YQ?purpose=inline)
+
+[medium.com](https://medium.com/i%CC%87stanbuldatascienceacademy/classification-problem-customer-churn-in-a-bank-aab878ef87f7?utm_source=chatgpt.com)
+
+**Findings:**
+
+- Positive correlation means two variables tend to increase together.
+- Negative correlation means one variable tends to decrease when the other increases.
+- Correlation close to zero indicates a weak linear relationship.
+
+**Business Insight:**
+
+The bank can identify relationships between transaction activity, credit limits and other customer attributes.
+
+Remember: Correlation does not prove causation.
+
+### **Summary of Numerical Analysis**
+
+| Variable            | Analysis method          |
+| ------------------- | ------------------------ |
+| Customer_Age        | Histogram, boxplot       |
+| Credit_Limit        | Histogram, boxplot       |
+| Total_Trans_Amt     | Histogram, boxplot       |
+| Total_Trans_Ct      | Histogram, boxplot       |
+| Months_on_book      | Distribution analysis    |
+| Total_Revolving_Bal | Distribution and boxplot |
+| Numerical variables | Correlation heatmap      |
+
+# **5. Final Thoughts**
+
+Based on the Exploratory Data Analysis, we can understand customer behaviour and identify possible patterns related to customer churn.
+
+The analysis helps us understand the following:
+
+1. Customer churn percentage and existing customer percentage.
+2. Customer distribution based on gender, education, income and card category.
+3. Customer financial behaviour through credit limits and transaction amounts.
+4. Relationships between different numerical variables.
+5. Possible customer segments that require attention to improve retention.
+
+**Final Business Recommendations:**
+
+- Identify customers who have reduced their transaction activities.
+- Analyse customers who show higher churn rates.
+- Improve customer engagement through personalised offers.
+- Review credit card benefits and services.
+- Monitor customer behaviour regularly to reduce churn.
+
+**Conclusion:**
+
+EDA provides a better understanding of customer data and helps identify patterns that may be associated with customer churn. These insights can help the bank make better business decisions and develop strategies to improve customer retention.
+
